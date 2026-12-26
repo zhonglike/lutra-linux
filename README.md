@@ -1,5 +1,7 @@
 # Lutra Linux
 
+[![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
+
 > 一只会使用工具的水獭，钻得进任何一台机器。
 
 Lutra 是一套从内核开始自建的轻量 Linux 发行版，面向「AI 原生」使用方式：系统本身就为 Agent 而生，能装、能跑、能被 AI 安全地操控。
